@@ -1,126 +1,189 @@
 <div align="center">
 
-# 🛍️ Aura Boutique - E-Commerce Web Application
+# 🛍️ Aura Boutique
+### AI-Powered Full-Stack E-Commerce Web Application
 
 <p align="center">
-A modern full-stack  E-commerce platform built with <strong>React, Vite, Express.js, and MongoDB </strong>.
+An intelligent modern e-commerce platform built with <strong>React, Vite, Node.js, Express, MongoDB, and Google AI</strong>.
 </p>
 
 <p align="center">
 
-![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react)
-![Vite](https://img.shields.io/badge/Vite-Latest-646CFF?style=for-the-badge&logo=vite)
-![Node.js](https://img.shields.io/badge/Node.js-Express-339933?style=for-the-badge&logo=node.js)
-![MongoDB](https://img.shields.io/badge/MongoDB-Mongoose-47A248?style=for-the-badge&logo=mongodb)
+![License](https://img.shields.io/badge/License-MIT-green.svg)
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)
+![Node.js](https://img.shields.io/badge/Node.js-Express-339933?logo=node.js)
+![MongoDB](https://img.shields.io/badge/MongoDB-Database-47A248?logo=mongodb)
+![Vite](https://img.shields.io/badge/Vite-Latest-646CFF?logo=vite)
+![Azure](https://img.shields.io/badge/Deployment-Microsoft_Azure-0078D4?logo=microsoftazure)
 ![JWT](https://img.shields.io/badge/JWT-Authentication-black?style=for-the-badge&logo=jsonwebtokens)
-![Google AI](https://img.shields.io/badge/Google-AI-4285F4?style=for-the-badge&logo=google)
+![Google AI](https://img.shields.io/badge/Google-Gemini_AI-4285F4?logo=google)
 
 </p>
 
-<p align="center">
-
-A complete AI-powered E-Commerce application featuring secure authentication, intelligent shopping assistance, responsive design, MongoDB database integration, and a modern user experience.
-
-</p>
+---
 
 </div>
 
----
-
 # 📖 Table of Contents
 
-- [Overview](#-overview)
-- [Features](#-features)
-- [Project Architecture](#-project-architecture)
-- [Technology Stack](#-technology-stack)
-- [Getting Started](#-getting-started)
-- [Environment Variables](#-environment-variables)
-- [Installation](#-installation)
-- [Running the Application](#-running-the-application)
-- [Database](#-database)
-- [Authentication Flow](#-authentication-flow)
-- [AI Assistant Workflow](#-ai-assistant-workflow)
-- [Available Scripts](#-available-scripts)
-- [Screenshots](#-screenshots)
-- [Future Improvements](#-future-improvements)
-- [Developer](#-developer)
-- [License](#-license)
+- Project Overview
+- Features
+- Tech Stack
+- System Architecture
+- Folder Structure
+- Getting Started
+- Installation
+- Environment Variables
+- Running the Application
+- AI Assistant
+- Authentication
+- Database
+- Azure Deployment
+- Screenshots
+- Future Improvements
+- Contributing
+- License
+- Author
 
 ---
 
-# 📖 Overview
+# 📌 Project Overview
 
-Aura Boutique is a modern AI-powered full-stack e-commerce application that delivers a seamless online shopping experience.
+Aura Boutique is a modern AI-powered full-stack e-commerce platform designed to provide users with an intuitive online shopping experience.
 
-The application combines a React frontend with an Express.js backend while leveraging MongoDB for persistent storage and Google Generative AI to provide customers with intelligent shopping assistance.
+The application combines modern frontend technologies with a scalable backend architecture while integrating Google's Generative AI to provide intelligent shopping assistance.
 
-Designed with scalability, responsiveness, and security in mind, the project demonstrates modern full-stack development practices and AI integration.
+The project demonstrates best practices for building production-ready MERN-style applications including authentication, database integration, shopping cart functionality, AI interaction, and cloud deployment.
 
 ---
 
 # ✨ Features
 
-## 👤 Authentication
+## Shopping
 
-- Secure User Registration
-- User Login
-- JWT Authentication
-- Password Encryption (bcrypt)
-- Protected Routes
-- Session Management
-
----
-
-## 🛍️ Shopping Experience
-
-- Browse Products
+- Product Catalog
 - Product Details
-- Product Categories
-- Responsive Product Cards
 - Shopping Cart
 - Quantity Management
-- Remove Products
 - Checkout Process
-
----
-
-## 🤖 AI Shopping Assistant
-
-- Google Generative AI Integration
-- Product Recommendations
-- Customer Assistance
-- Smart Shopping Suggestions
-- Interactive AI Chat
-
----
-
-## 📦 Orders
-
-- Place Orders
 - Order Confirmation
-- Order History
-- Purchase Summary
 
 ---
 
-## 🎨 User Interface
+## Authentication
 
-- Responsive Layout
-- Modern Design
-- Hero Banner
-- Authentication Modal
-- Product Modal
-- Shopping Cart Drawer
+- User Registration
+- User Login
+- Password Encryption (bcrypt)
+- JWT Authentication
+- Protected User Sessions
+
+---
+
+## AI Assistant
+
+- Google Gemini AI Integration
+- Product Recommendations
+- Shopping Assistance
+- Customer Support
+- Intelligent Responses
+
+---
+
+## Backend
+
+- Express REST API
+- MongoDB Database
+- Mongoose ODM
+- Authentication APIs
+- Order Management
+
+---
+
+## User Experience
+
+- Responsive Design
+- Modern UI
+- Interactive Components
+- Smooth Navigation
 - Mobile Friendly
-- Smooth Animations
 
 ---
 
-# 🏗️ Project Architecture
+# 🛠 Tech Stack
 
-```text
-E-Commerce_web-app-main/
+## Frontend
+
+- React 19
+- Vite
+- CSS
+- Lucide Icons
+- Motion
+
+---
+
+## Backend
+
+- Node.js
+- Express.js
+
+---
+
+## Database
+
+- MongoDB
+- Mongoose
+
+---
+
+## Authentication
+
+- JWT
+- bcryptjs
+
+---
+
+## AI
+
+- Google Gemini API
+
+---
+
+## Deployment
+
+- Microsoft Azure
+
+---
+
+# 🏗 System Architecture
+
+```
+Client (React + Vite)
+
+        │
+
+        ▼
+
+Express Server (Node.js)
+
+        │
+
+ ┌──────┴─────────┐
+ │                │
+ ▼                ▼
+
+MongoDB       Google Gemini AI
+```
+
+---
+
+# 📂 Project Structure
+
+```
+Aura-Boutique/
+
 │
+
 ├── server/
 │   ├── db.js
 │   ├── models.js
@@ -138,87 +201,24 @@ E-Commerce_web-app-main/
 ├── server.js
 ├── package.json
 ├── vite.config.js
-├── index.html
-├── .env
 └── README.md
 ```
 
 ---
 
-# 💻 Technology Stack
-
-## Frontend
-
-- React 19
-- Vite
-- JavaScript
-- CSS3
-- Lucide React
-- Motion
-
-### Backend
-
-- Node.js
-- Express.js
-- MongoDB
-- Mongoose
-
-### Authentication
-
-- JWT
-- bcryptjs
-
-### Artificial Intelligence
-
-- Google Generative AI SDK
-
-### Development Tools
-
-- npm
-- dotenv
-
----
-
 # 🚀 Getting Started
 
-## Prerequisites
-
-Before running the project, make sure you have installed:
-
-- Node.js (18+)
-- npm
-- MongoDB Atlas account
-- Google AI Studio API Key
-
----
-
-# 🔐 Environment Variables
-
-Create a `.env` file in the project root.
-
-```env
-MONGODB_URI=your_mongodb_connection_string
-
-JWT_SECRET=your_secret_key
-
-GOOGLE_API_KEY=your_google_ai_api_key
-```
-
----
-
-# ⚙️ Installation
-
-## Clone the Repository
+## Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/Aura-Boutique.git
-```
+git clone https://github.com/your-username/Aura-Boutique.git
 
-Enter the project folder
-
-```bash
 cd Aura-Boutique
 ```
+
+---
+
+# 📦 Installation
 
 Install dependencies
 
@@ -228,27 +228,37 @@ npm install
 
 ---
 
-# ▶️ Running the Application
+# ⚙ Environment Variables
 
-Start the development server
+Create a `.env` file.
+
+```
+MONGODB_URI=your_mongodb_connection_string
+
+JWT_SECRET=your_secret_key
+
+GOOGLE_API_KEY=your_google_ai_key
+
+PORT=3000
+```
+
+---
+
+# ▶ Running the Application
+
+Development
 
 ```bash
 npm run dev
 ```
 
-Application URL
-
-```
-http://localhost:3000
-```
-
-Build production version
+Production Build
 
 ```bash
 npm run build
 ```
 
-Run production server
+Run Production
 
 ```bash
 npm start
@@ -256,240 +266,263 @@ npm start
 
 ---
 
-# 🗄️ Database
+# 🤖 AI Shopping Assistant
 
-MongoDB Atlas is used to store application data.
+Aura Boutique integrates **Google Gemini AI** to provide an intelligent shopping experience.
 
-Collections include:
+Capabilities include:
+
+- Product recommendations
+- Customer support
+- Shopping advice
+- Product explanations
+- Personalized suggestions
+
+---
+
+# 🔐 Authentication
+
+The project uses JSON Web Tokens for authentication.
+
+Workflow:
+
+```
+Register
+
+↓
+
+Login
+
+↓
+
+JWT Generated
+
+↓
+
+Protected Routes
+
+↓
+
+Secure User Session
+```
+
+Passwords are securely encrypted using **bcryptjs**.
+
+---
+
+# 🗄 Database
+
+MongoDB stores:
 
 - Users
 - Products
 - Orders
+- Customer Information
 
-The project uses **Mongoose ODM** for database interactions.
+Mongoose provides schema validation and simplifies database operations.
 
 ---
 
-# 🔐 Authentication Flow
+# ☁ Microsoft Azure Deployment
 
-```text
-User
- │
- ▼
-Register / Login
- │
- ▼
-Express API
- │
- ▼
-JWT Token Generated
- │
- ▼
-Protected Requests
- │
- ▼
-Authorized Resources
+The application is cloud-ready and successfully deployed using **Microsoft Azure**.
+
+Azure provides:
+
+- Cloud Hosting
+- Automatic Deployment
+- Continuous Delivery
+- Scalability
+- Monitoring
+- High Availability
+- HTTPS Support
+
+Deployment workflow:
+
 ```
+GitHub Repository
 
----
+↓
 
-# 🤖 AI Assistant Workflow
+Azure Deployment Center
 
-```text
-Customer Question
-        │
-        ▼
-Google AI API
-        │
-        ▼
-Prompt Processing
-        │
-        ▼
-AI Response
-        │
-        ▼
-Shopping Recommendation
+↓
+
+Build Process
+
+↓
+
+Azure Web App
+
+↓
+
+Production Deployment
 ```
-
----
-
-# 📜 Available Scripts
-
-| Command | Description |
-|----------|-------------|
-| npm install | Install project dependencies |
-| npm run dev | Start development server |
-| npm run build | Create production build |
-| npm start | Run production server |
-| npm run preview | Preview production build |
-| npm run lint | Run linter |
 
 ---
 
 # 📸 Screenshots
 
-The following screenshots demonstrate the application's key features and user interface.
+## 🏠 Home Page
+
+```
+Screenshots/Web-app running on localhost1.png
+```
+
+Landing page displaying featured products and navigation.
 
 ---
 
-## 🏠 Homepage
+## 🛒 Product Catalog
 
-> Displays the landing page with the hero section, featured products, navigation bar, and modern responsive design.
-
-```md
-![Homepage](Screenshots/homepage.png)
 ```
+Screenshots/Web-app running on localhost -product.png
+```
+
+Displays available products with shopping functionality.
 
 ---
 
-## 🛍️ Product Catalog
+## 🤖 AI Assistant
 
-> Browse available products with responsive cards, pricing, descriptions, and shopping options.
-
-```md
-![Products](Screenshots/products.png)
 ```
+Screenshots/Web-app running on localhost-Aura_AI.png
+```
+
+Interactive AI assistant powered by Google Gemini.
 
 ---
 
-## 📄 Product Details
+## 🛍 Shopping Experience
 
-> Detailed product information including images, pricing, descriptions, and the **Add to Cart** functionality.
-
-```md
-![Product Details](Screenshots/product-details.png)
+```
+Screenshots/Web-app running on localhost2.png
 ```
 
----
-
-## 🛒 Shopping Cart
-
-> Manage selected products, update quantities, remove items, and review purchases before checkout.
-
-```md
-![Shopping Cart](Screenshots/cart.png)
-```
-
----
-
-## 🔐 User Authentication
-
-> Secure Login and Registration system using JWT authentication.
-
-```md
-![Authentication](Screenshots/login.png)
-```
+Browse products and manage shopping cart.
 
 ---
 
 ## 💳 Checkout
 
-> Checkout page allowing customers to complete their purchase.
-
-```md
-![Checkout](Screenshots/checkout.png)
+```
+Screenshots/payment£confirmation.png
 ```
 
+Order confirmation after successful checkout.
+
 ---
 
-## ✅ Order Confirmation
+## 🍃 MongoDB Database
 
-> Successful order confirmation displayed after completing a purchase.
-
-```md
-![Order Confirmation](Screenshots/order-confirmation.png)
+```
+Screenshots/aura_boutique-database using mongoCompass.png
 ```
 
+Database connected successfully using MongoDB Compass.
+
 ---
 
-## 🤖 AI Shopping Assistant
+## 🔌 Database Connection
 
-> Google AI-powered shopping assistant providing intelligent product recommendations and answering customer questions.
-
-```md
-![AI Assistant](Screenshots/ai-assistant.png)
+```
+Screenshots/Connected to MongoDB via Mongoose successfully .png
 ```
 
+Successful Mongoose connection.
+
 ---
 
-## 🍃 MongoDB Connection
+## ☁ Azure Deployment Center
 
-> Successful backend connection to MongoDB Atlas.
-
-```md
-![MongoDB](Screenshots/mongodb-connected.png)
+```
+Azure deployment center.png
 ```
 
+Microsoft Azure deployment configuration.
+
 ---
 
-## 🗃️ Database Collections
+## 🚀 Azure Live Deployment
 
-> MongoDB collections storing users, products, and order information.
-
-```md
-![Database Collections](Screenshots/database-collections.png)
+```
+web-app deployed in Azure .png
 ```
 
+Application deployed successfully on Azure.
+
 ---
 
-### Recommended Screenshots Folder
+## ⚙ GitHub Pages Workflow
 
-```text
-Screenshots/
-│
-├── homepage.png
-├── products.png
-├── product-details.png
-├── cart.png
-├── login.png
-├── checkout.png
-├── order-confirmation.png
-├── ai-assistant.png
-├── mongodb-connected.png
-└── database-collections.png
+```
+Pages build and deployment.png
 ```
 
-> **Note:** Replace the image names above with the actual filenames in your `Screenshots` folder if they differ.
+Deployment pipeline configuration.
 
 ---
 
-# 🔒 Security
-
-- JWT Authentication
-- Password Hashing using bcrypt
-- Protected API Routes
-- Environment Variables
-- MongoDB Secure Connection
-- Secure Authentication Workflow
-
----
-
-# 🚀 Future Improvements
+# 📈 Future Improvements
 
 - Product Search
+- Product Categories
 - Wishlist
-- Product Reviews
-- Product Ratings
-- Coupon System
+- User Profiles
 - Admin Dashboard
 - Inventory Management
-- Stripe Payment Gateway
-- PayPal Integration
+- Payment Gateway Integration
 - Email Notifications
-- Product Filtering
-- User Profiles
+- Product Reviews
 - Dark Mode
 - Analytics Dashboard
+- Multi-language Support
+- Coupons
+- Recommendation Engine
 
 ---
 
-# 👨‍💻 Developer
+# 🤝 Contributing
 
-**Yassine Kaltoum**
+Contributions are welcome.
 
-**Software & Network Engineer**
+1. Fork the repository.
 
-Master's Student in Software Engineering
+2. Create a feature branch.
+
+```bash
+git checkout -b feature/NewFeature
+```
+
+3. Commit changes.
+
+```bash
+git commit -m "Add New Feature"
+```
+
+4. Push branch.
+
+```bash
+git push origin feature/NewFeature
+```
+
+5. Open a Pull Request.
+
+---
+
+# 📜 License
+
+This project is licensed under the **MIT License**.
+
+See the LICENSE file for details.
+
+---
+
+# 👨‍💻 Author
+
+**Yassine Kalthoum**
+
+Software & Network Engineering
 
 ### Expertise
 
@@ -501,44 +534,10 @@ Master's Student in Software Engineering
 
 ---
 
-# 🤝 Contributing
-
-Contributions are welcome!
-
-If you'd like to improve this project:
-
-1. Fork the repository.
-2. Create a new feature branch.
-3. Commit your changes.
-4. Push your branch.
-5. Open a Pull Request.
-
----
-
-# 📄 License
-
-This project is licensed under the **MIT License**.
-
-You are free to:
-
-- ✅ Use the software commercially
-- ✅ Modify the source code
-- ✅ Distribute the software
-- ✅ Use it privately
-- ✅ Sublicense the software
-
-Under the following condition:
-
-- Include the original copyright and license notice in all copies or substantial portions of the software.
-
-See the **LICENSE** file for complete details.
-
----
-
 <div align="center">
 
-### ⭐ If you found this project helpful, please consider giving it a Star!
+### ⭐ If you found this project useful, consider giving it a Star!
 
-Made with ❤️ using **React • Node.js • Express.js • MongoDB **
+Made with ❤️ using React, Express.js , MongoDB , Node.js and Microsoft Azure.
 
 </div>
